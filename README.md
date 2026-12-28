@@ -1,3 +1,5 @@
+This repository now lives at https://codeberg.org/cfillion/imagev
+
 # ImageV
 
 [![Build status](https://github.com/cfillion/imagev/workflows/build/badge.svg)](https://github.com/cfillion/imagev/actions)
